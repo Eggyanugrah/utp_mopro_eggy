@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450">
+  <defs>
+    <linearGradient id="ps2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#271419"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="50%" cy="32%" r="38%">
+      <stop offset="0%" stop-color="#fca5a5" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#7f1d1d" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#ps2)"/>
+  <circle cx="150" cy="145" r="110" fill="url(#lamp)"/>
+  <!-- Rusun building silhouette -->
+  <rect x="65" y="105" width="170" height="220" fill="#111115" stroke="#52525b" stroke-width="1.5"/>
+  <!-- Dim apartment windows -->
+  <g fill="#450a0a" opacity="0.85">
+    <rect x="85" y="125" width="24" height="30"/><rect x="138" y="125" width="24" height="30"/><rect x="191" y="125" width="24" height="30"/>
+    <rect x="85" y="175" width="24" height="30"/><rect x="191" y="175" width="24" height="30"/>
+    <rect x="85" y="225" width="24" height="30"/><rect x="138" y="225" width="24" height="30"/><rect x="191" y="225" width="24" height="30"/>
+  </g>
+  <!-- Lit eerie center window with silhouette -->
+  <rect x="138" y="175" width="24" height="30" fill="#fecaca"/>
+  <circle cx="150" cy="187" r="4.5" fill="#18181b"/>
+  <path d="M142 205 Q150 192 158 205 Z" fill="#18181b"/>
+  <text x="150" y="64" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="4" fill="#fca5a5">JOKO ANWAR</text>
+  <text x="150" y="376" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="23" letter-spacing="2" fill="#fef2f2">PENGABDI SETAN 2</text>
+  <text x="150" y="404" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="4" fill="#f87171">COMMUNION</text>
+</svg>

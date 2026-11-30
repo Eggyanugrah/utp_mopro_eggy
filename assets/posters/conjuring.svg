@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450">
+  <defs>
+    <linearGradient id="conj" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c0a09"/>
+      <stop offset="55%" stop-color="#1c1917"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <radialGradient id="treeGlow" cx="50%" cy="44%" r="42%">
+      <stop offset="0%" stop-color="#d6d3d1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0c0a09" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#conj)"/>
+  <circle cx="150" cy="195" r="115" fill="url(#treeGlow)"/>
+  <!-- Creepy bare tree -->
+  <path d="M150 310 L150 185 M150 215 L105 155 M150 205 L198 148 M125 180 L92 170 M176 175 L212 168" stroke="#09090b" stroke-width="6" stroke-linecap="round"/>
+  <!-- Hanging noose rope & antique house -->
+  <line x1="185" y1="160" x2="185" y2="215" stroke="#a8a29e" stroke-width="1.5"/>
+  <rect x="75" y="265" width="75" height="45" fill="#09090b" stroke="#57534e" stroke-width="1"/>
+  <polygon points="70,265 112,235 155,265" fill="#09090b" stroke="#57534e" stroke-width="1"/>
+  <rect x="106" y="280" width="12" height="16" fill="#fef08a" opacity="0.7"/>
+  <text x="150" y="64" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="4" fill="#a8a29e">JAMES WAN</text>
+  <text x="150" y="376" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="25" letter-spacing="3" fill="#f5f5f4">THE CONJURING</text>
+  <text x="150" y="404" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="3" fill="#d6d3d1">BASED ON TRUE CASE FILES</text>
+</svg>

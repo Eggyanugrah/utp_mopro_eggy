@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450">
+  <defs>
+    <linearGradient id="wm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#083344"/>
+      <stop offset="55%" stop-color="#0e7490"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#wm)"/>
+  <circle cx="150" cy="145" r="46" fill="#fef3c7" opacity="0.85"/>
+  <!-- Iceland mountains -->
+  <polygon points="0,295 85,180 165,295" fill="#0f172a" opacity="0.55"/>
+  <polygon points="105,295 205,155 300,295" fill="#0f172a" opacity="0.75"/>
+  <!-- Winding road -->
+  <path d="M135 450 Q165 370 140 325 T160 285" stroke="#fcd34d" stroke-width="4" fill="none" stroke-dasharray="8 6"/>
+  <!-- Camera frame corner marks -->
+  <g stroke="#e0f2fe" stroke-width="2" fill="none" opacity="0.6">
+    <path d="M30 50 L30 30 L50 30"/><path d="M250 30 L270 30 L270 50"/>
+    <path d="M30 400 L30 420 L50 420"/><path d="M250 420 L270 420 L270 400"/>
+  </g>
+  <text x="150" y="64" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="4" fill="#bae6fd">THE SECRET LIFE OF</text>
+  <text x="150" y="382" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="23" letter-spacing="3" fill="#ffffff">WALTER MITTY</text>
+  <text x="150" y="408" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="2" fill="#99f6e4">STOP DREAMING. START LIVING.</text>
+</svg>

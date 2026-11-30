@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450">
+  <defs>
+    <linearGradient id="bw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="60%" stop-color="#3f3f46"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#bw)"/>
+  <!-- Cinema screen spotlight -->
+  <polygon points="150,55 45,300 255,300" fill="#ffffff" opacity="0.09"/>
+  <!-- Film frame border -->
+  <rect x="42" y="95" width="216" height="165" rx="6" fill="#09090b" stroke="#d4d4d8" stroke-width="2" opacity="0.85"/>
+  <!-- Two silhouettes watching cinema -->
+  <circle cx="128" cy="218" r="14" fill="#e4e4e7"/>
+  <path d="M106 258 Q128 232 150 258 Z" fill="#e4e4e7"/>
+  <circle cx="172" cy="222" r="13" fill="#a1a1aa"/>
+  <path d="M150 258 Q172 235 194 258 Z" fill="#a1a1aa"/>
+  <!-- Warm heart spark -->
+  <circle cx="150" cy="155" r="24" fill="#fbbf24" opacity="0.22"/>
+  <circle cx="150" cy="155" r="6" fill="#fde68a"/>
+  <text x="150" y="65" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="4" fill="#d4d4d8">YANDY LAURENS</text>
+  <text x="150" y="346" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="23" letter-spacing="2" fill="#fafafa">JATUH CINTA</text>
+  <text x="150" y="376" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="17" letter-spacing="1" fill="#d4d4d8">SEPERTI DI FILM-FILM</text>
+  <text x="150" y="408" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="3" fill="#fbbf24">★ 9.5/10 FAVORIT</text>
+</svg>

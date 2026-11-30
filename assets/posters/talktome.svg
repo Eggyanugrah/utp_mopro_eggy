@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450">
+  <defs>
+    <linearGradient id="ttm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <radialGradient id="handGlow" cx="50%" cy="46%" r="38%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#ttm)"/>
+  <circle cx="150" cy="205" r="110" fill="url(#handGlow)"/>
+  <!-- Ceramic cursed hand silhouette -->
+  <path d="M126 285 L126 205 Q126 190 134 190 Q140 190 140 205 L140 155 Q140 142 147 142 Q154 142 154 155 L154 146 Q154 134 161 134 Q168 134 168 146 L168 164 Q168 152 175 152 Q182 152 182 164 L182 232 Q182 260 172 285 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Scribble marks on hand -->
+  <path d="M135 235 L170 218 M136 250 L168 242 M148 165 L148 195" stroke="#1e1b4b" stroke-width="1.5" opacity="0.7"/>
+  <!-- 90 seconds timer badge -->
+  <circle cx="150" cy="205" r="88" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.6"/>
+  <text x="150" y="64" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="4" fill="#d8b4fe">A24 HORROR</text>
+  <text x="150" y="378" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="30" letter-spacing="3" fill="#faf5ff">TALK TO ME</text>
+  <text x="150" y="406" text-anchor="middle" font-family="sans-serif" font-size="10" letter-spacing="3" fill="#c084fc">90 SECONDS. DON'T LET IT IN.</text>
+</svg>

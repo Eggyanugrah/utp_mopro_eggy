@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c0d07"/>
+      <stop offset="52%" stop-color="#9a3412"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="42%" r="35%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#f97316" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="300" height="450" fill="url(#sky)"/>
+  <circle cx="150" cy="185" r="105" fill="url(#sun)"/>
+  <circle cx="150" cy="185" r="54" fill="#fde68a" opacity="0.9"/>
+  <circle cx="218" cy="110" r="14" fill="#fed7aa" opacity="0.55"/>
+  <!-- Desert dunes -->
+  <path d="M0 305 Q95 255 190 298 T300 285 L300 450 L0 450 Z" fill="#431407" opacity="0.85"/>
+  <path d="M0 345 Q130 305 235 350 T300 340 L300 450 L0 450 Z" fill="#1c0a04"/>
+  <!-- Lone Fremen silhouette -->
+  <path d="M146 286 L151 271 L156 286 L153 310 L148 310 Z" fill="#1c0a04"/>
+  <circle cx="151" cy="267" r="3.5" fill="#1c0a04"/>
+  <!-- Spice particles -->
+  <g fill="#fde68a" opacity="0.6">
+    <circle cx="64" cy="220" r="1.5"/><circle cx="95" cy="240" r="1"/>
+    <circle cx="235" cy="215" r="1.5"/><circle cx="195" cy="250" r="1.2"/>
+  </g>
+  <text x="150" y="64" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="6" fill="#fed7aa" opacity="0.85">DENIS VILLENEUVE</text>
+  <text x="150" y="395" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="32" letter-spacing="5" fill="#fef3c7">DUNE</text>
+  <text x="150" y="420" text-anchor="middle" font-family="sans-serif" font-weight="600" font-size="12" letter-spacing="4" fill="#fdba74">PART TWO</text>
+</svg>
